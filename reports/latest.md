@@ -1,19 +1,17 @@
-# Cybersecurity job monitor — 2026-12-05
+# Cybersecurity job monitor — 2026-12-06
 
-_Run at 2026-12-05 19:39:04. 3 new matches since last run, 177 total open matches across all monitored companies._
+_Run at 2026-12-06 19:37:28. 1 new matches since last run, 179 total open matches across all monitored companies._
 
-## Other new matches — 3 new
+## Other new matches — 1 new
 
-- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973239002) · Remote, United Kingdom · _via greenhouse_
-- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973240002) · Remote, Canada · _via greenhouse_
-- **gitlab** — [Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8973337002) · Remote, Canada · _via greenhouse_
+- **elastic** — [Senior Platform Engineer - Developer Productivity](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060) · United States · _via greenhouse_
 
-## All currently-open matches across all companies (177)
+## All currently-open matches across all companies (179)
 
 These are every matching open req on the monitored ATS endpoints right now, including ones you've already seen. Use this as your complete pipeline view.
 
-- **affirm** — [Manager, Fraud Operations](https://job-boards.greenhouse.io/affirm/jobs/7821076003) · Remote US · _via greenhouse_
 - **affirm** — [Manager, Fraud Operations](https://job-boards.greenhouse.io/affirm/jobs/7821078003) · Remote Canada · _via greenhouse_
+- **affirm** — [Manager, Fraud Operations](https://job-boards.greenhouse.io/affirm/jobs/7821076003) · Remote US · _via greenhouse_
 - **affirm** — [Manager, Software Engineering (Identity)](https://job-boards.greenhouse.io/affirm/jobs/8012584003) · Remote UK · _via greenhouse_
 - **affirm** — [Security Risk Management Lead](https://job-boards.greenhouse.io/affirm/jobs/7718808003) · Remote US · _via greenhouse_
 - **affirm** — [Security Risk Management Lead](https://job-boards.greenhouse.io/affirm/jobs/8036613003) · Remote Canada · _via greenhouse_
@@ -21,21 +19,21 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **affirm** — [Senior Manager, Security Incident Response](https://job-boards.greenhouse.io/affirm/jobs/8045378003) · Remote Canada · _via greenhouse_
 - **affirm** — [Senior Manager, Security Incident Response](https://job-boards.greenhouse.io/affirm/jobs/8045376003) · Remote US · _via greenhouse_
 - **affirm** — [Senior Security Engineer - Insider Threat](https://job-boards.greenhouse.io/affirm/jobs/8035736003) · Remote Canada · _via greenhouse_
-- **affirm** — [Senior Site Reliability Engineer (SRE & Platform Reliability)](https://job-boards.greenhouse.io/affirm/jobs/8218346003) · Remote Poland · _via greenhouse_
 - **affirm** — [Senior Site Reliability Engineer (SRE & Platform Reliability)](https://job-boards.greenhouse.io/affirm/jobs/8218344003) · Remote Spain · _via greenhouse_
+- **affirm** — [Senior Site Reliability Engineer (SRE & Platform Reliability)](https://job-boards.greenhouse.io/affirm/jobs/8218346003) · Remote Poland · _via greenhouse_
 - **affirm** — [Senior Software Engineer, Back-end (Fraud)](https://job-boards.greenhouse.io/affirm/jobs/8201459003) · Remote Poland · _via greenhouse_
 - **affirm** — [Senior Software Engineer, Back-end, (Fraud)](https://job-boards.greenhouse.io/affirm/jobs/8213907003) · Remote Spain · _via greenhouse_
-- **affirm** — [Senior Software Engineer, Backend (Trust & Safety)](https://job-boards.greenhouse.io/affirm/jobs/8197334003) · Remote US · _via greenhouse_
 - **affirm** — [Senior Software Engineer, Backend (Trust & Safety)](https://job-boards.greenhouse.io/affirm/jobs/8197336003) · Remote Canada · _via greenhouse_
+- **affirm** — [Senior Software Engineer, Backend (Trust & Safety)](https://job-boards.greenhouse.io/affirm/jobs/8197334003) · Remote US · _via greenhouse_
 - **affirm** — [Senior Software Engineer, Backend (Trust Infra)](https://job-boards.greenhouse.io/affirm/jobs/8199161003) · Remote US · _via greenhouse_
 - **affirm** — [Senior Software Engineer, Backend (Trust Infra)](https://job-boards.greenhouse.io/affirm/jobs/8199163003) · Remote Canada · _via greenhouse_
-- **affirm** — [Staff Security Engineer, Enterprise AI](https://job-boards.greenhouse.io/affirm/jobs/7994553003) · Remote US · _via greenhouse_
 - **affirm** — [Staff Security Engineer, Enterprise AI](https://job-boards.greenhouse.io/affirm/jobs/7994555003) · Remote Canada · _via greenhouse_
+- **affirm** — [Staff Security Engineer, Enterprise AI](https://job-boards.greenhouse.io/affirm/jobs/7994553003) · Remote US · _via greenhouse_
 - **affirm** — [Staff Software Engineer, Backend (Fraud Decisioning) ](https://job-boards.greenhouse.io/affirm/jobs/7995359003) · Remote US · _via greenhouse_
-- **affirm** — [Staff Software Engineer, Backend (Identity Decisioning)](https://job-boards.greenhouse.io/affirm/jobs/8003801003) · Remote Canada · _via greenhouse_
 - **affirm** — [Staff Software Engineer, Backend (Identity Decisioning)](https://job-boards.greenhouse.io/affirm/jobs/8003799003) · Remote US · _via greenhouse_
-- **affirm** — [Staff Software Engineer, Mobile (App Infrastructure)](https://job-boards.greenhouse.io/affirm/jobs/7829427003) · Remote US · _via greenhouse_
+- **affirm** — [Staff Software Engineer, Backend (Identity Decisioning)](https://job-boards.greenhouse.io/affirm/jobs/8003801003) · Remote Canada · _via greenhouse_
 - **affirm** — [Staff Software Engineer, Mobile (App Infrastructure)](https://job-boards.greenhouse.io/affirm/jobs/7829429003) · Remote Canada · _via greenhouse_
+- **affirm** — [Staff Software Engineer, Mobile (App Infrastructure)](https://job-boards.greenhouse.io/affirm/jobs/7829427003) · Remote US · _via greenhouse_
 - **airbnb** — [Communications Manager, Trust](https://careers.airbnb.com/positions/8385577?gh_jid=8385577) · San Francisco, United States  · _via greenhouse_
 - **airbnb** — [Creative Director Copy, Social](https://careers.airbnb.com/positions/8394407?gh_jid=8394407) · United States · _via greenhouse_
 - **airbnb** — [Engineering Manager, Streaming Infrastructure](https://careers.airbnb.com/positions/8330153?gh_jid=8330153) · USA · _via greenhouse_
@@ -116,9 +114,11 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **elastic** — [Lead IT Systems Engineer](https://jobs.elastic.co/jobs?gh_jid=8395756&gh_jid=8395756) · United States · _via greenhouse_
 - **elastic** — [Principal Product Manager, Security Pricing and Packaging (Serverless) - Security Solutions](https://jobs.elastic.co/jobs?gh_jid=8316745&gh_jid=8316745) · United States · _via greenhouse_
 - **elastic** — [Principal Software Engineer (Java) - Security - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8082612&gh_jid=8082612) · United States · _via greenhouse_
+- **elastic** — [Principal Software Engineer I - CI/CD - Platform Engineering Productivity](https://jobs.elastic.co/jobs?gh_jid=8240105&gh_jid=8240105) · United States · _via greenhouse_
 - **elastic** — [Regional Marketing Manager, US National Security](https://jobs.elastic.co/jobs?gh_jid=8239998&gh_jid=8239998) · United States · _via greenhouse_
 - **elastic** — [Senior Director of Product Management, Endpoint Security & XDR](https://jobs.elastic.co/jobs?gh_jid=8214106&gh_jid=8214106) · United States · _via greenhouse_
 - **elastic** — [Senior Java Engineer - Security - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8318197&gh_jid=8318197) · United States · _via greenhouse_
+- **elastic** — [Senior Platform Engineer - Developer Productivity](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060) · United States · _via greenhouse_
 - **elastic** — [Senior Security Research Engineer](https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901) · United States · _via greenhouse_
 - **elastic** — [Senior Software Engineer - IAM - Control Plane - Platform](https://jobs.elastic.co/jobs?gh_jid=8108689&gh_jid=8108689) · United States · _via greenhouse_
 - **figma** — [Director, Product Design - Systems & Infrastructure ](https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004) · San Francisco, CA • New York, NY • United States · _via greenhouse_
