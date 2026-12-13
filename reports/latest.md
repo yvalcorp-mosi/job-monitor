@@ -1,13 +1,8 @@
-# Cybersecurity job monitor — 2026-12-12
+# Cybersecurity job monitor — 2026-12-13
 
-_Run at 2026-12-12 04:42:38. 4 new matches since last run, 194 total open matches across all monitored companies._
+_Run at 2026-12-13 03:27:45. 0 new matches since last run, 194 total open matches across all monitored companies._
 
-## Other new matches — 4 new
-
-- **brex** — [Senior Software Engineer, Cloud Infrastructure](https://www.brex.com/careers/8983663002?gh_jid=8983663002) · New York, New York, United States · _via greenhouse_
-- **brex** — [Senior Software Engineer, Cloud Infrastructure](https://www.brex.com/careers/8983606002?gh_jid=8983606002) · Seattle, Washington, United States · _via greenhouse_
-- **brex** — [Senior Software Engineer, Cloud Infrastructure](https://www.brex.com/careers/8983662002?gh_jid=8983662002) · San Francisco, California, United States · _via greenhouse_
-- **recordedfuture** — [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8982774002) · Remote - USA · _via greenhouse_
+_No new matching jobs since last run. The script is working — it's just that no matching reqs were posted in the interval._
 
 ## All currently-open matches across all companies (194)
 
@@ -105,8 +100,8 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **coinbase** — [Staff Software Engineer, Developer Infrastructure](https://www.coinbase.com/careers/positions/8233500?gh_jid=8233500) · Remote - USA · _via greenhouse_
 - **coinbase** — [Staff Software Engineer, Developer Infrastructure (Test Infrastructure)](https://www.coinbase.com/careers/positions/7964410?gh_jid=7964410) · Remote - USA · _via greenhouse_
 - **coinbase** — [Staff Software Engineer, Infrastructure (Datastores)](https://www.coinbase.com/careers/positions/8286487?gh_jid=8286487) · Remote - USA · _via greenhouse_
-- **coinbase** — [Staff Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571) · Remote - India · _via greenhouse_
 - **coinbase** — [Staff Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811) · Remote - USA · _via greenhouse_
+- **coinbase** — [Staff Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571) · Remote - India · _via greenhouse_
 - **coinbase** — [Staff Software Engineer, TRUST Network ](https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472) · Remote - USA · _via greenhouse_
 - **datadog** — [Associate Customer Success Manager - Boston](https://careers.datadoghq.com/detail/8301102/?gh_jid=8301102) · Boston, Massachusetts, USA · _via greenhouse_
 - **datadog** — [Director, Enterprise Security Sales](https://careers.datadoghq.com/detail/8234299/?gh_jid=8234299) · Chicago, Illinois, USA · _via greenhouse_
