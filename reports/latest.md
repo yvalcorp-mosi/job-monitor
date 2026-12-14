@@ -1,10 +1,10 @@
-# Cybersecurity job monitor — 2026-12-13
+# Cybersecurity job monitor — 2026-12-14
 
-_Run at 2026-12-13 03:27:45. 0 new matches since last run, 194 total open matches across all monitored companies._
+_Run at 2026-12-14 02:50:12. 0 new matches since last run, 193 total open matches across all monitored companies._
 
 _No new matching jobs since last run. The script is working — it's just that no matching reqs were posted in the interval._
 
-## All currently-open matches across all companies (194)
+## All currently-open matches across all companies (193)
 
 These are every matching open req on the monitored ATS endpoints right now, including ones you've already seen. Use this as your complete pipeline view.
 
@@ -52,24 +52,24 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **boxinc** — [Senior Incident Commander, Cloud Ops](https://job-boards.greenhouse.io/boxinc/jobs/8250406) · Redwood City, CA, United States · _via greenhouse_
 - **boxinc** — [Social Impact Program Manager](https://job-boards.greenhouse.io/boxinc/jobs/8469823) · Chicago, Illinois, United States, New York, NY, United States, Redwood City, CA, United States  · _via greenhouse_
 - **boxinc** — [Staff Product Manager, Threat Detection](https://job-boards.greenhouse.io/boxinc/jobs/8403447) · Redwood City, CA, United States · _via greenhouse_
-- **brex** — [Director, Fraud Risk & Operations](https://www.brex.com/careers/8981484002?gh_jid=8981484002) · Seattle, Washington, United States · _via greenhouse_
 - **brex** — [Director, Fraud Risk & Operations](https://www.brex.com/careers/8981481002?gh_jid=8981481002) · New York, New York, United States · _via greenhouse_
 - **brex** — [Director, Fraud Risk & Operations](https://www.brex.com/careers/8981468002?gh_jid=8981468002) · San Francisco, California, United States · _via greenhouse_
+- **brex** — [Director, Fraud Risk & Operations](https://www.brex.com/careers/8981484002?gh_jid=8981484002) · Seattle, Washington, United States · _via greenhouse_
 - **brex** — [Senior GRC Engineer](https://www.brex.com/careers/8943782002?gh_jid=8943782002) · San Francisco, California, United States · _via greenhouse_
 - **brex** — [Senior GRC Engineer](https://www.brex.com/careers/8943780002?gh_jid=8943780002) · Seattle, Washington, United States · _via greenhouse_
 - **brex** — [Senior GRC Engineer](https://www.brex.com/careers/8943620002?gh_jid=8943620002) · New York, New York, United States · _via greenhouse_
-- **brex** — [Senior Growth Marketing Manager, Paid Social](https://www.brex.com/careers/8784416002?gh_jid=8784416002) · New York, New York, United States · _via greenhouse_
-- **brex** — [Senior Growth Marketing Manager, Paid Social](https://www.brex.com/careers/8784418002?gh_jid=8784418002) · Seattle, Washington, United States · _via greenhouse_
 - **brex** — [Senior Growth Marketing Manager, Paid Social](https://www.brex.com/careers/8782292002?gh_jid=8782292002) · San Francisco, California, United States · _via greenhouse_
+- **brex** — [Senior Growth Marketing Manager, Paid Social](https://www.brex.com/careers/8784418002?gh_jid=8784418002) · Seattle, Washington, United States · _via greenhouse_
+- **brex** — [Senior Growth Marketing Manager, Paid Social](https://www.brex.com/careers/8784416002?gh_jid=8784416002) · New York, New York, United States · _via greenhouse_
+- **brex** — [Senior Software Engineer, Cloud Infrastructure](https://www.brex.com/careers/8983662002?gh_jid=8983662002) · San Francisco, California, United States · _via greenhouse_
 - **brex** — [Senior Software Engineer, Cloud Infrastructure](https://www.brex.com/careers/8983663002?gh_jid=8983663002) · New York, New York, United States · _via greenhouse_
 - **brex** — [Senior Software Engineer, Cloud Infrastructure](https://www.brex.com/careers/8983606002?gh_jid=8983606002) · Seattle, Washington, United States · _via greenhouse_
-- **brex** — [Senior Software Engineer, Cloud Infrastructure](https://www.brex.com/careers/8983662002?gh_jid=8983662002) · San Francisco, California, United States · _via greenhouse_
+- **brex** — [Staff Design Engineer, Design Infrastructure](https://www.brex.com/careers/8965883002?gh_jid=8965883002) · San Francisco, California, United States · _via greenhouse_
 - **brex** — [Staff Design Engineer, Design Infrastructure](https://www.brex.com/careers/8966308002?gh_jid=8966308002) · New York, New York, United States · _via greenhouse_
 - **brex** — [Staff Design Engineer, Design Infrastructure](https://www.brex.com/careers/8966312002?gh_jid=8966312002) · Seattle, Washington, United States · _via greenhouse_
-- **brex** — [Staff Design Engineer, Design Infrastructure](https://www.brex.com/careers/8965883002?gh_jid=8965883002) · San Francisco, California, United States · _via greenhouse_
+- **brex** — [Staff Software Engineer - Identity & Access Management](https://www.brex.com/careers/8859394002?gh_jid=8859394002) · San Francisco, California, United States · _via greenhouse_
 - **brex** — [Staff Software Engineer - Identity & Access Management](https://www.brex.com/careers/8859337002?gh_jid=8859337002) · New York, New York, United States · _via greenhouse_
 - **brex** — [Staff Software Engineer - Identity & Access Management](https://www.brex.com/careers/8859393002?gh_jid=8859393002) · Seattle, Washington, United States · _via greenhouse_
-- **brex** — [Staff Software Engineer - Identity & Access Management](https://www.brex.com/careers/8859394002?gh_jid=8859394002) · San Francisco, California, United States · _via greenhouse_
 - **coinbase** — [Associate Manager, Broker-dealer Compliance](https://www.coinbase.com/careers/positions/8460670?gh_jid=8460670) · Remote - USA · _via greenhouse_
 - **coinbase** — [Broker Dealer Operations, Senior Associate](https://www.coinbase.com/careers/positions/8249920?gh_jid=8249920) · Remote - USA · _via greenhouse_
 - **coinbase** — [Business Operations, Senior Associate](https://www.coinbase.com/careers/positions/7980600?gh_jid=7980600) · Remote - USA · _via greenhouse_
@@ -130,7 +130,6 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **elastic** — [Senior Java Engineer - Security - Elasticsearch](https://jobs.elastic.co/jobs?gh_jid=8318197&gh_jid=8318197) · United States · _via greenhouse_
 - **elastic** — [Senior Platform Engineer - Developer Productivity](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060) · United States · _via greenhouse_
 - **elastic** — [Senior Security Research Engineer](https://jobs.elastic.co/jobs?gh_jid=8347901&gh_jid=8347901) · United States · _via greenhouse_
-- **elastic** — [Senior Software Engineer - EDR Workflows - Security](https://jobs.elastic.co/jobs?gh_jid=8099226&gh_jid=8099226) · United States · _via greenhouse_
 - **elastic** — [Senior Software Engineer - IAM - Control Plane - Platform](https://jobs.elastic.co/jobs?gh_jid=8108689&gh_jid=8108689) · United States · _via greenhouse_
 - **figma** — [Director, Product Design - Systems & Infrastructure ](https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004) · San Francisco, CA • New York, NY • United States · _via greenhouse_
 - **figma** — [Manager, Software Engineering - AI Infrastructure](https://boards.greenhouse.io/figma/jobs/6138981004?gh_jid=6138981004) · San Francisco, CA • New York, NY • United States · _via greenhouse_
@@ -142,9 +141,9 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **gitlab** — [Senior Backend Engineer, Core DevOps: Artifact Central](https://job-boards.greenhouse.io/gitlab/jobs/8687958002) · Remote, United States · _via greenhouse_
 - **gitlab** — [Senior Recruiter, Security](https://job-boards.greenhouse.io/gitlab/jobs/8957660002) · Remote, United States · _via greenhouse_
 - **gitlab** — [Senior Software Engineer, Security Factory: Code Security](https://job-boards.greenhouse.io/gitlab/jobs/8738179002) · Remote, Canada; Remote, United States · _via greenhouse_
-- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973240002) · Remote, Canada · _via greenhouse_
-- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8932489002) · Remote, United States · _via greenhouse_
 - **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973239002) · Remote, United Kingdom · _via greenhouse_
+- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8932489002) · Remote, United States · _via greenhouse_
+- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973240002) · Remote, Canada · _via greenhouse_
 - **gitlab** — [Senior Threat Research Engineer, Security Factory: Threat Research](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) · Remote, Israel; Remote, Poland; Remote, United Kingdom · _via greenhouse_
 - **gitlab** — [Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8973337002) · Remote, Canada · _via greenhouse_
 - **gitlab** — [Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8773546002) · Remote · _via greenhouse_
