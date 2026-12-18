@@ -1,25 +1,28 @@
-# Cybersecurity job monitor — 2026-12-17
+# Cybersecurity job monitor — 2026-12-18
 
-_Run at 2026-12-17 17:25:03. 1 new matches since last run, 187 total open matches across all monitored companies._
+_Run at 2026-12-18 17:01:35. 3 new matches since last run, 182 total open matches across all monitored companies._
 
-## Other new matches — 1 new
+## Other new matches — 3 new
 
-- **twilio** — [Sr Architect, Machine Learning – Identity, Fraud & Risk](https://job-boards.greenhouse.io/twilio/jobs/8396149) · Remote - US · _via greenhouse_
+- **huntress** — [Principal Threat Intel Incident Commander](https://job-boards.greenhouse.io/huntress/jobs/8232147003) · Remote Ireland · _via greenhouse_
+- **affirm** — [Security Risk Management Lead (Security Risk & Compliance)](https://job-boards.greenhouse.io/affirm/jobs/8227076003) · Remote US · _via greenhouse_
+- **reddit** — [Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)](https://job-boards.greenhouse.io/reddit/jobs/8500842) · Remote - Ireland · _via greenhouse_
 
-## All currently-open matches across all companies (187)
+## All currently-open matches across all companies (182)
 
 These are every matching open req on the monitored ATS endpoints right now, including ones you've already seen. Use this as your complete pipeline view.
 
-- **affirm** — [Manager, Fraud Operations](https://job-boards.greenhouse.io/affirm/jobs/7821078003) · Remote Canada · _via greenhouse_
 - **affirm** — [Manager, Fraud Operations](https://job-boards.greenhouse.io/affirm/jobs/7821076003) · Remote US · _via greenhouse_
+- **affirm** — [Manager, Fraud Operations](https://job-boards.greenhouse.io/affirm/jobs/7821078003) · Remote Canada · _via greenhouse_
 - **affirm** — [Manager, Software Engineering (Identity)](https://job-boards.greenhouse.io/affirm/jobs/8012584003) · Remote UK · _via greenhouse_
-- **affirm** — [Security Risk Management Lead](https://job-boards.greenhouse.io/affirm/jobs/8036613003) · Remote Canada · _via greenhouse_
 - **affirm** — [Security Risk Management Lead](https://job-boards.greenhouse.io/affirm/jobs/7718808003) · Remote US · _via greenhouse_
+- **affirm** — [Security Risk Management Lead](https://job-boards.greenhouse.io/affirm/jobs/8036613003) · Remote Canada · _via greenhouse_
+- **affirm** — [Security Risk Management Lead (Security Risk & Compliance)](https://job-boards.greenhouse.io/affirm/jobs/8227076003) · Remote US · _via greenhouse_
 - **affirm** — [Security Risk Management Operations Lead, Third Party Program](https://job-boards.greenhouse.io/affirm/jobs/8209367003) · Remote Canada · _via greenhouse_
 - **affirm** — [Security Risk Management Operations Lead, Third Party Program](https://job-boards.greenhouse.io/affirm/jobs/8209365003) · Remote US · _via greenhouse_
 - **affirm** — [Senior Machine Learning Engineer (Fraud)](https://job-boards.greenhouse.io/affirm/jobs/7806920003) · Remote Canada · _via greenhouse_
-- **affirm** — [Senior Manager, Security Incident Response](https://job-boards.greenhouse.io/affirm/jobs/8045376003) · Remote US · _via greenhouse_
 - **affirm** — [Senior Manager, Security Incident Response](https://job-boards.greenhouse.io/affirm/jobs/8045378003) · Remote Canada · _via greenhouse_
+- **affirm** — [Senior Manager, Security Incident Response](https://job-boards.greenhouse.io/affirm/jobs/8045376003) · Remote US · _via greenhouse_
 - **affirm** — [Senior Security Engineer - Insider Threat](https://job-boards.greenhouse.io/affirm/jobs/8035736003) · Remote Canada · _via greenhouse_
 - **affirm** — [Senior Site Reliability Engineer (SRE & Platform Reliability)](https://job-boards.greenhouse.io/affirm/jobs/8218344003) · Remote Spain · _via greenhouse_
 - **affirm** — [Senior Site Reliability Engineer (SRE & Platform Reliability)](https://job-boards.greenhouse.io/affirm/jobs/8218346003) · Remote Poland · _via greenhouse_
@@ -30,8 +33,8 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **affirm** — [Staff Security Engineer, Enterprise AI](https://job-boards.greenhouse.io/affirm/jobs/7994555003) · Remote Canada · _via greenhouse_
 - **affirm** — [Staff Security Engineer, Enterprise AI](https://job-boards.greenhouse.io/affirm/jobs/7994553003) · Remote US · _via greenhouse_
 - **affirm** — [Staff Software Engineer, Backend (Fraud Decisioning) ](https://job-boards.greenhouse.io/affirm/jobs/7995359003) · Remote US · _via greenhouse_
-- **affirm** — [Staff Software Engineer, Backend (Identity Decisioning)](https://job-boards.greenhouse.io/affirm/jobs/8003801003) · Remote Canada · _via greenhouse_
 - **affirm** — [Staff Software Engineer, Backend (Identity Decisioning)](https://job-boards.greenhouse.io/affirm/jobs/8003799003) · Remote US · _via greenhouse_
+- **affirm** — [Staff Software Engineer, Backend (Identity Decisioning)](https://job-boards.greenhouse.io/affirm/jobs/8003801003) · Remote Canada · _via greenhouse_
 - **affirm** — [Staff Software Engineer, Mobile (App Infrastructure)](https://job-boards.greenhouse.io/affirm/jobs/7829429003) · Remote Canada · _via greenhouse_
 - **affirm** — [Staff Software Engineer, Mobile (App Infrastructure)](https://job-boards.greenhouse.io/affirm/jobs/7829427003) · Remote US · _via greenhouse_
 - **airbnb** — [Communications Manager, Trust](https://careers.airbnb.com/positions/8385577?gh_jid=8385577) · San Francisco, United States  · _via greenhouse_
@@ -97,8 +100,8 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **coinbase** — [Staff Software Engineer, Developer Infrastructure](https://www.coinbase.com/careers/positions/8233500?gh_jid=8233500) · Remote - USA · _via greenhouse_
 - **coinbase** — [Staff Software Engineer, Developer Infrastructure (Test Infrastructure)](https://www.coinbase.com/careers/positions/7964410?gh_jid=7964410) · Remote - USA · _via greenhouse_
 - **coinbase** — [Staff Software Engineer, Infrastructure (Datastores)](https://www.coinbase.com/careers/positions/8286487?gh_jid=8286487) · Remote - USA · _via greenhouse_
-- **coinbase** — [Staff Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811) · Remote - USA · _via greenhouse_
 - **coinbase** — [Staff Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571) · Remote - India · _via greenhouse_
+- **coinbase** — [Staff Software Engineer, Security Platform](https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811) · Remote - USA · _via greenhouse_
 - **coinbase** — [Staff Software Engineer, TRUST Network ](https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472) · Remote - USA · _via greenhouse_
 - **datadog** — [Director, Enterprise Security Sales](https://careers.datadoghq.com/detail/8234299/?gh_jid=8234299) · Chicago, Illinois, USA · _via greenhouse_
 - **datadog** — [Director, Product Design - Cloud Security](https://careers.datadoghq.com/detail/8443296/?gh_jid=8443296) · New York, New York, USA · _via greenhouse_
@@ -108,7 +111,6 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **datadog** — [Manager I, Engineering - Zero Trust Networking](https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419) · New York, New York, USA · _via greenhouse_
 - **datadog** — [Manager, Corporate Security](https://careers.datadoghq.com/detail/8400860/?gh_jid=8400860) · New York, New York, USA · _via greenhouse_
 - **datadog** — [Senior Enablement Program Associate - Technical Solutions Enablement](https://careers.datadoghq.com/detail/8279776/?gh_jid=8279776) · New York, New York, USA · _via greenhouse_
-- **datadog** — [Senior Manager, Product Design - Security](https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102) · New York, New York, USA · _via greenhouse_
 - **datadog** — [Senior Platform Product Manager - AI SDLC Trusted Throughput](https://careers.datadoghq.com/detail/7947683/?gh_jid=7947683) · New York, New York, USA · _via greenhouse_
 - **datadog** — [Senior Product Marketing Manager - Incident Response](https://careers.datadoghq.com/detail/8121553/?gh_jid=8121553) · New York, New York, USA; San Francisco, California, USA · _via greenhouse_
 - **datadog** — [Senior Sales Engineer - SoCal](https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709) · California, USA, Remote · _via greenhouse_
@@ -136,30 +138,25 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **gitlab** — [Senior Backend Engineer, Core DevOps: Artifact Central](https://job-boards.greenhouse.io/gitlab/jobs/8687958002) · Remote, United States · _via greenhouse_
 - **gitlab** — [Senior Recruiter, Security](https://job-boards.greenhouse.io/gitlab/jobs/8957660002) · Remote, United States · _via greenhouse_
 - **gitlab** — [Senior Software Engineer, Security Factory: Code Security](https://job-boards.greenhouse.io/gitlab/jobs/8738179002) · Remote, Canada; Remote, United States · _via greenhouse_
-- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973239002) · Remote, United Kingdom · _via greenhouse_
-- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973240002) · Remote, Canada · _via greenhouse_
 - **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8932489002) · Remote, United States · _via greenhouse_
+- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973240002) · Remote, Canada · _via greenhouse_
+- **gitlab** — [Senior Staff SRE, Architecture Engineering: Hosted Runners](https://job-boards.greenhouse.io/gitlab/jobs/8973239002) · Remote, United Kingdom · _via greenhouse_
 - **gitlab** — [Senior Threat Research Engineer, Security Factory: Threat Research](https://job-boards.greenhouse.io/gitlab/jobs/8937275002) · Remote, Israel; Remote, Poland; Remote, United Kingdom · _via greenhouse_
-- **gitlab** — [Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8973337002) · Remote, Canada · _via greenhouse_
-- **gitlab** — [Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8989026002) · Remote, Poland · _via greenhouse_
-- **gitlab** — [Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8773546002) · Remote, United Kingdom · _via greenhouse_
-- **gitlab** — [Site Reliability Engineer, Infrastructure Platforms —(Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8623389002) · Remote, US · _via greenhouse_
 - **gitlab** — [Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)](https://job-boards.greenhouse.io/gitlab/jobs/8689236002) · Remote, United States · _via greenhouse_
 - **gitlab** — [Staff Backend Engineer, Trusted Agentic Development](https://job-boards.greenhouse.io/gitlab/jobs/8978340002) · Remote, Poland · _via greenhouse_
 - **gitlab** — [Staff Security Engineer, IAM](https://job-boards.greenhouse.io/gitlab/jobs/8970034002) · Remote, Canada; Remote, United States · _via greenhouse_
 - **huntress** — [Principal Product Marketing Manager - Identity](https://job-boards.greenhouse.io/huntress/jobs/8203864003) · United States of America · _via greenhouse_
 - **huntress** — [Principal Software Engineer, SIEM (Ruby/Rails) ](https://job-boards.greenhouse.io/huntress/jobs/7776837003) · United States of America · _via greenhouse_
+- **huntress** — [Principal Threat Intel Incident Commander](https://job-boards.greenhouse.io/huntress/jobs/8232147003) · Remote Ireland · _via greenhouse_
 - **huntress** — [Senior Software Engineer- Agentic SOC](https://job-boards.greenhouse.io/huntress/jobs/8015561003) · United States of America · _via greenhouse_
-- **instacart** — [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team ](https://instacart.careers/job/?gh_jid=8458414) · Canada - Remote (ON, AB, BC, or NS Only) · _via greenhouse_
 - **instacart** — [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team ](https://instacart.careers/job/?gh_jid=8458413) · United States - Remote · _via greenhouse_
-- **instacart** — [Manager, Policy Communications (West, Canada & Social Impact)](https://instacart.careers/job/?gh_jid=8469590) · Canada - Remote (ON, AB, BC, or NS Only) · _via greenhouse_
+- **instacart** — [Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team ](https://instacart.careers/job/?gh_jid=8458414) · Canada - Remote (ON, AB, BC, or NS Only) · _via greenhouse_
 - **instacart** — [Manager, Policy Communications (West, Canada & Social Impact)](https://instacart.careers/job/?gh_jid=8464663) · United States - Remote · _via greenhouse_
+- **instacart** — [Manager, Policy Communications (West, Canada & Social Impact)](https://instacart.careers/job/?gh_jid=8469590) · Canada - Remote (ON, AB, BC, or NS Only) · _via greenhouse_
 - **instacart** — [Security Incident Manager](https://instacart.careers/job/?gh_jid=8383333) · Canada - Remote (ON, AB, BC, or NS Only) · _via greenhouse_
 - **instacart** — [Senior Credit and Collections Associate](https://instacart.careers/job/?gh_jid=8439295) · United States - Remote · _via greenhouse_
 - **instacart** — [Senior Engineering Manager, ML Infrastructure & Generative AI Platform](https://instacart.careers/job/?gh_jid=8488077) · United States - Remote · _via greenhouse_
 - **instacart** — [Senior Engineering Manager, ML Infrastructure & Generative AI Platform](https://instacart.careers/job/?gh_jid=8488078) · Canada - Remote (ON, AB, BC, or NS Only) · _via greenhouse_
-- **instacart** — [Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team](https://instacart.careers/job/?gh_jid=8447856) · Canada - Remote (ON, AB, BC, or NS Only) · _via greenhouse_
-- **instacart** — [Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team](https://instacart.careers/job/?gh_jid=8444149) · United States - Remote · _via greenhouse_
 - **mongodb** — [Principal Software Engineer, Security](https://www.mongodb.com/careers/job/?gh_jid=8274032) · New York City; Seattle; United States · _via greenhouse_
 - **mongodb** — [Senior Product Security Engineer, Assessments](https://www.mongodb.com/careers/job/?gh_jid=8440513) · New York City; Seattle; United States · _via greenhouse_
 - **mongodb** — [Senior Site Reliability Engineer, Infrastructure Security](https://www.mongodb.com/careers/job/?gh_jid=7668289) · Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC · _via greenhouse_
@@ -177,11 +174,11 @@ These are every matching open req on the monitored ATS endpoints right now, incl
 - **reddit** — [Senior Software Engineer, Infrastructure Engineering](https://job-boards.greenhouse.io/reddit/jobs/8331341) · Remote - United States · _via greenhouse_
 - **reddit** — [Senior Staff Machine Learning Systems Engineer, Ads ML Platform](https://job-boards.greenhouse.io/reddit/jobs/8157275) · Remote - United States · _via greenhouse_
 - **reddit** — [Senior Staff SRE, Site Experience](https://job-boards.greenhouse.io/reddit/jobs/8369169) · Remote - United States · _via greenhouse_
-- **reddit** — [Staff Machine Learning Engineer, AI Security](https://job-boards.greenhouse.io/reddit/jobs/8203478) · Remote - United States · _via greenhouse_
 - **reddit** — [Staff Machine Learning Systems Engineer](https://job-boards.greenhouse.io/reddit/jobs/7731788) · Remote - United States · _via greenhouse_
 - **reddit** — [Staff SRE, Site Experience](https://job-boards.greenhouse.io/reddit/jobs/8018555) · Remote - United States · _via greenhouse_
 - **reddit** — [Staff Software Engineer - Site Defense](https://job-boards.greenhouse.io/reddit/jobs/8175131) · Remote - United States · _via greenhouse_
 - **reddit** — [Staff Software Engineer, Identity & Access Management](https://job-boards.greenhouse.io/reddit/jobs/8031491) · Remote - United States · _via greenhouse_
+- **reddit** — [Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)](https://job-boards.greenhouse.io/reddit/jobs/8500842) · Remote - Ireland · _via greenhouse_
 - **stripe** — [Fraud Operations Manager](https://stripe.com/jobs/search?gh_jid=8175832) · US-Remote · _via greenhouse_
 - **stripe** — [Product Manager, Radar - Fraud and Abuse Prevention](https://stripe.com/jobs/search?gh_jid=8306158) · San Francisco, Seattle, New York, US-Remote · _via greenhouse_
 - **stripe** — [Sales Manager, Product- Fraud & Risk](https://stripe.com/jobs/search?gh_jid=8181036) · San Francisco, NYC, Seattle, Chicago, Remote · _via greenhouse_
