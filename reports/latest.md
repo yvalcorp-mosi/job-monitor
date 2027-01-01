@@ -1,6 +1,6 @@
-# Cybersecurity job monitor — 2026-12-31
+# Cybersecurity job monitor — 2027-01-01
 
-_Run at 2026-12-31 19:12:27. 0 new matches since last run, 183 total open matches across all monitored companies._
+_Run at 2027-01-01 19:11:49. 0 new matches since last run, 183 total open matches across all monitored companies._
 
 _No new matching jobs since last run. The script is working — it's just that no matching reqs were posted in the interval._
 
